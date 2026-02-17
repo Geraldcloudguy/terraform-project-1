@@ -7,6 +7,11 @@ This project provisions:
 - A security group (SSH + HTTP)
 - An EC2 instance
 
+This diagram shows the structure of the AWS resources created using Terraform in this project.
+## Architecture Diagram
+
+![Project 1 Architecture Diagram](project-1.png)
+
 ## How to run
 
 terraform init  
