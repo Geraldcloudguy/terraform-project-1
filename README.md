@@ -1,3 +1,4 @@
+This project demonstrates AWS infrastructure deployment using Terraform. It includes VPC, public subnets, security groups, and an EC2 instance.
 # Terraform Project 1 – Basic AWS Infrastructure
 
 This project provisions:
@@ -11,6 +12,12 @@ This project provisions:
 terraform init  
 terraform plan  
 terraform apply  
+## How to run (Mock Apply)
+
+1. Configure your AWS credentials
+2. Run `terraform init`
+3. Run `terraform plan -var "ami_id=<AMI_ID>" -var "region=<REGION>"`
+4. Run `terraform apply -var "ami_id=<AMI_ID>" -var "region=<REGION>"`
 
 ## Outputs
 
